@@ -1,0 +1,153 @@
+.progress-container {
+  text-align: center;
+  padding: 20px;
+  font-family: "Poppins", "Segoe UI", sans-serif;
+  background: #f7faff;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Title */
+.progress-container h2 {
+  margin-bottom: 8px;
+  color: #1f2d3d;
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+/* Circular Progress */
+.progress-ring {
+  position: relative;
+  width: 140px;
+  height: 140px;
+  margin: 15px auto;
+}
+
+.progress-ring svg {
+  width: 140px;
+  height: 140px;
+  transform: rotate(-90deg);
+}
+
+.progress-ring circle {
+  fill: none;
+  stroke-width: 10;
+  stroke: #e6e6e6;
+  r: 65;
+  cx: 70;
+  cy: 70;
+  stroke-linecap: round;
+}
+
+.progress-ring circle:nth-child(2) {
+  stroke: #4cafef;
+  stroke-dasharray: 408; /* circumference */
+  stroke-dashoffset: 408;
+  transition: stroke-dashoffset 0.5s ease;
+}
+
+.progress-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #2d3e50;
+}
+
+/* Calories text */
+.calories {
+  font-size: 0.95rem;
+  margin-bottom: 15px;
+  color: #444;
+}
+
+/* Meal Input */
+.meal-inputs {
+  position: relative;
+  margin: 15px auto;
+  width: 260px;
+}
+
+.meal-inputs input {
+  width: 100%;
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 0.9rem;
+  transition: 0.3s;
+}
+
+.meal-inputs input:focus {
+  border-color: #4cafef;
+  box-shadow: 0 0 4px rgba(76, 175, 239, 0.3);
+}
+
+.meal-inputs button {
+  margin-top: 8px;
+  padding: 8px 14px;
+  background: #4cafef;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.meal-inputs button:hover {
+  background: #2d8dee;
+}
+
+/* Suggestions Dropdown */
+.suggestions {
+  background: #fff;
+  border: 1px solid #ddd;
+  list-style: none;
+  padding: 4px;
+  margin: 5px 0 0;
+  border-radius: 6px;
+  max-height: 120px;
+  overflow-y: auto;
+  text-align: left;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.05);
+}
+
+.suggestions li {
+  padding: 6px;
+  cursor: pointer;
+  border-radius: 4px;
+  font-size: 0.9rem;
+}
+
+.suggestions li:hover {
+  background: #f1f8ff;
+  color: #2d8dee;
+}
+
+/* Meal Cards */
+.meal-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+  gap: 12px;
+  margin-top: 15px;
+  width: 100%;
+  max-width: 600px;
+}
+
+.meal-card {
+  background: #fff;
+  padding: 12px;
+  border-radius: 10px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease;
+  font-size: 0.9rem;
+}
+
+.meal-card:hover {
+  transform: scale(1.03);
+}

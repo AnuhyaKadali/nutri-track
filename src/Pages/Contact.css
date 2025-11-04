@@ -1,0 +1,79 @@
+/* ===== Container ===== */
+.contact-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  font-family: "Segoe UI", sans-serif;
+  background: linear-gradient(145deg, #ffe0f0, #c3f0ff);
+  padding: 40px;
+}
+
+/* ===== Form ===== */
+.contact-form {
+  width: 100%;
+  max-width: 500px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  padding: 30px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.95);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  position: relative;
+  overflow: hidden;
+}
+
+.contact-form h2 {
+  text-align: center;
+  color: #ff6f91;
+  margin-bottom: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 12px;
+  border: 2px solid #ddd;
+  border-radius: 12px;
+  outline: none;
+  font-size: 15px;
+  transition: all 0.3s ease;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: #ff6f91;
+  box-shadow: 0 0 10px rgba(255, 111, 145, 0.3);
+}
+
+.contact-form button {
+  background: linear-gradient(135deg, #ff6f91, #ff95a2);
+  color: #fff;
+  padding: 12px;
+  font-size: 16px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.contact-form button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(255,111,145,0.4);
+}
+
+/* ===== Success Message ===== */
+.success-msg {
+  text-align: center;
+  margin-top: 10px;
+  font-weight: bold;
+  color: #27ae60;
+  animation: fadeIn 0.5s ease;
+}
+
+/* ===== Animations ===== */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px);}
+  to { opacity: 1; transform: translateY(0);}
+}

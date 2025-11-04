@@ -1,0 +1,110 @@
+/* Whole Page */
+.bmi-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;              /* full screen height */
+  background: linear-gradient(135deg, #a8edea, #fed6e3);
+  font-family: "Poppins", sans-serif;
+}
+
+/* Card */
+.bmi-card {
+  background: #ffffff;
+  padding: 2rem 2.5rem;
+  border-radius: 16px;
+  text-align: center;
+  box-shadow: 0px 6px 20px rgba(0, 0, 0, 0.1);
+  width: 350px;
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+/* Title */
+.bmi-card h2 {
+  font-size: 1.8rem;
+  color: #222;
+  margin-bottom: 0.5rem;
+}
+
+.bmi-subtitle {
+  font-size: 0.95rem;
+  color: #555;
+  margin-bottom: 1.5rem;
+}
+
+/* Inputs */
+.bmi-inputs {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.bmi-inputs input {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+  outline: none;
+  transition: 0.3s;
+}
+
+.bmi-inputs input:focus {
+  border-color: #007bff;
+  box-shadow: 0px 0px 5px rgba(0, 123, 255, 0.3);
+}
+
+.bmi-inputs button {
+  margin-top: 10px;
+  padding: 10px;
+  background: #007bff;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.bmi-inputs button:hover {
+  background: #0056b3;
+}
+
+/* Result */
+.bmi-result {
+  margin-top: 1.5rem;
+  padding: 1rem;
+  border-radius: 10px;
+  background: #f8f9fa;
+  box-shadow: inset 0px 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.bmi-result p {
+  margin: 5px 0;
+  font-size: 1.1rem;
+  color: #333;
+}
+
+.bmi-result span {
+  font-weight: bold;
+  color: #007bff;
+}
+
+.bmi-category {
+  font-weight: 600;
+  font-size: 1rem;
+  margin-top: 5px;
+  color: #28a745; /* default green (normal) */
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
